@@ -4,8 +4,8 @@
 
 **[下载安装版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.2/AI-Whale-Launcher-0.1.2-windows-x64-setup.exe)**　·　**[下载便携版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.2/AI-Whale-Launcher-0.1.2-windows-x64-portable.zip)**　·　[全部版本与校验文件](https://github.com/kun905/ai-whale-downloads/releases)
 
-> **自愿测试**　[v0.1.3-beta.1 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.1.3-beta.1) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.1.3-beta.1)（AGPL-3.0）
-> 测试版支持官方账号识别、一键汉化与插件目录修复，需要手动下载。与正式版共用本机账号和设置。上方下载链接仍为正式版。
+> **自愿测试**　[v0.1.3-beta.2 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.1.3-beta.2) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.1.3-beta.2)（AGPL-3.0）
+> 测试版默认开启本机对话同步。完全退出 Codex，切换官方账号或 AI Whale 账号再启动，即可同步这台电脑上由启动器管理的对话。需要隔离时，请在首次启动 Codex 前进入「本机工具」关闭同步。继续发消息时，相关上下文会发给所选服务商。测试版需手动下载，与正式版共用本机账号和设置。
 
 适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。安装版可选择启动器的安装路径，建议使用独立的空文件夹。升级会沿用已登记的路径。便携版请将整个 ZIP 解压到新目录，再双击 AIWhaleLauncher.exe。
 
