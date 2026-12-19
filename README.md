@@ -4,6 +4,9 @@
 
 **[下载安装版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.2/AI-Whale-Launcher-0.1.2-windows-x64-setup.exe)**　·　**[下载便携版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.2/AI-Whale-Launcher-0.1.2-windows-x64-portable.zip)**　·　[全部版本与校验文件](https://github.com/kun905/ai-whale-downloads/releases)
 
+> **自愿测试**　[v0.1.3-beta.1 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.1.3-beta.1) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.1.3-beta.1)（AGPL-3.0）
+> 测试版支持官方账号识别、一键汉化与插件目录修复，需要手动下载。与正式版共用本机账号和设置。上方下载链接仍为正式版。
+
 适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。安装版可选择启动器的安装路径，建议使用独立的空文件夹。升级会沿用已登记的路径。便携版请将整个 ZIP 解压到新目录，再双击 AIWhaleLauncher.exe。
 
 | 浅色 | 深色 |
