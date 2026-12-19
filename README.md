@@ -2,9 +2,9 @@
 
 用自己的 ChatGPT 账号或 AI Whale 账号启动 Codex，按电脑独立选择计费分组。支持浅色和深色主题。
 
-**[下载安装版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.3/AI-Whale-Launcher-0.1.3-windows-x64-setup.exe)**　·　**[下载便携版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.3/AI-Whale-Launcher-0.1.3-windows-x64-portable.zip)**　·　[全部版本与校验文件](https://github.com/kun905/ai-whale-downloads/releases)
+**[下载安装版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.4/AI-Whale-Launcher-0.1.4-windows-x64-setup.exe)**　·　**[下载便携版](https://github.com/kun905/ai-whale-downloads/releases/download/v0.1.4/AI-Whale-Launcher-0.1.4-windows-x64-portable.zip)**　·　[全部版本与校验文件](https://github.com/kun905/ai-whale-downloads/releases)
 
-> **当前正式版**　[v0.1.3 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.1.3) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.1.3)（AGPL-3.0）
+> **当前正式版**　[v0.1.4 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.1.4) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.1.4)（AGPL-3.0）
 > 正式版默认同步本机对话和项目文件夹。升级后完全退出 Codex，通过启动器再打开即可补回已有对话的项目归属。可在「本机工具 → 本机对话同步」单独关闭项目同步。原目录只读，不复制项目文件或授予信任。如需隔离，请在首次启动前关闭总开关。续聊上下文会发给所选服务商。从测试版升级后请打开正式版快捷方式，原账号和设置会保留。
 
 适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。安装版可选择启动器的安装路径，建议使用独立的空文件夹。升级会沿用已登记的路径。便携版请将整个 ZIP 解压到新目录，再双击 AIWhaleLauncher.exe。
@@ -38,4 +38,6 @@
 
 本版没有 Windows Authenticode 代码签名，Windows 可能显示未知发布者。请从本仓库下载，在 PowerShell 中执行 `Get-FileHash -Algorithm SHA256 文件路径`，与发布页的 SHA256SUMS.txt 核对。校验不符请勿运行。
 
-AI Whale 启动器为第三方工具，与 OpenAI 或 Microsoft 无隶属关系。Codex 安装包由 OpenAI 或 Microsoft Store 提供。启动器的安装管理功能部分移植自 [Codex App Manager](https://github.com/Wangnov/Codex-App-Manager)，随启动器提供 MIT 许可。启动器按 AGPL-3.0 发布，部分功能移植自 [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus)，详见[许可与来源](https://github.com/kun905/ai-whale-launcher-open/blob/v0.1.3/NOTICE.md)。
+AI Whale 启动器为第三方工具，与 OpenAI 或 Microsoft 无隶属关系。Codex 安装包由 OpenAI 或 Microsoft Store 提供。启动器的安装管理功能部分移植自 [Codex App Manager](https://github.com/Wangnov/Codex-App-Manager)，随启动器提供 MIT 许可。启动器按 AGPL-3.0 发布，部分功能移植自 [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus)，详见[许可与来源](https://github.com/kun905/ai-whale-launcher-open/blob/v0.1.4/NOTICE.md)。
+
+若对话只显示首句或缺少回复，请退出 Codex，在启动器的「本机工具 → 本机对话同步」开启「导入原有记录」并点击「立即同步」。请保留原来的 .codex 目录。
