@@ -4,7 +4,9 @@
 
 **[官网下载页](https://sub.aigcwhale.top/launcher-updates/)**　·　**[下载安装版](https://sub.aigcwhale.top/launcher-updates/setup.exe)**　·　**[下载便携版](https://sub.aigcwhale.top/launcher-updates/portable.zip)**　·　[GitHub 备用下载与校验文件](https://github.com/kun905/ai-whale-downloads/releases/latest)
 
-> **当前正式版**　[v0.5.0 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.5.0) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.5.0)（AGPL-3.0）
+> **当前正式版**　[v0.5.1 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.5.1) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.5.1)（AGPL-3.0）
+> **生图助手重连**　修复部分 Windows 路径和授权文件短暂占用导致的 IMAGE_NOT_CONNECTED。升级后请完全退出 Codex，再从新版启动器打开一次。
+>
 > **离线中文（实验）**　在「本机工具 → Codex 界面语言」点击「启用简体中文」，保存工作并完全退出 Codex，再从 AI Whale 启动。无法获取远程语言设置时，启动器会尝试加载 Codex 自带的中文翻译。功能默认关闭，可恢复原语言。部分界面可能仍显示英文，登录、对话和生图仍需联网。
 >
 > v0.4.6 起，检查版本和下载更新优先直连 AI Whale 官网。v0.4.5 及更早版本若连不上 GitHub，请退出旧启动器，从[官网下载页](https://sub.aigcwhale.top/launcher-updates/)手动覆盖安装一次。便携版请完整解压到新文件夹。
@@ -44,6 +46,6 @@
 
 本版没有 Windows Authenticode 代码签名，Windows 可能显示未知发布者。请从本仓库下载，在 PowerShell 中执行 `Get-FileHash -Algorithm SHA256 文件路径`，与发布页的 SHA256SUMS.txt 核对。校验不符请勿运行。
 
-AI Whale 启动器为第三方工具，与 OpenAI 或 Microsoft 无隶属关系。Codex 安装包由 OpenAI 或 Microsoft Store 提供。启动器的安装管理功能部分移植自 [Codex App Manager](https://github.com/Wangnov/Codex-App-Manager)，随启动器提供 MIT 许可。启动器按 AGPL-3.0 发布，部分功能移植自 [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus)，详见[许可与来源](https://github.com/kun905/ai-whale-launcher-open/blob/v0.5.0/NOTICE.md)。
+AI Whale 启动器为第三方工具，与 OpenAI 或 Microsoft 无隶属关系。Codex 安装包由 OpenAI 或 Microsoft Store 提供。启动器的安装管理功能部分移植自 [Codex App Manager](https://github.com/Wangnov/Codex-App-Manager)，随启动器提供 MIT 许可。启动器按 AGPL-3.0 发布，部分功能移植自 [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus)，详见[许可与来源](https://github.com/kun905/ai-whale-launcher-open/blob/v0.5.1/NOTICE.md)。
 
 若对话只显示首句或缺少回复，请退出 Codex，在启动器的「本机工具 → 本机对话同步」开启「导入原有记录」并点击「立即同步」。请保留原来的 .codex 目录。
