@@ -4,10 +4,10 @@
 
 **[官网下载页](https://sub.aigcwhale.top/launcher-updates/)**　·　**[下载安装版](https://sub.aigcwhale.top/launcher-updates/setup.exe)**　·　**[下载便携版](https://sub.aigcwhale.top/launcher-updates/portable.zip)**　·　[GitHub 备用下载与校验文件](https://github.com/kun905/ai-whale-downloads/releases/latest)
 
-> **当前正式版**　[v0.6.0 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.6.0) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.6.0)（AGPL-3.0）
+> **当前正式版**　[v0.7.0 安装包和便携包](https://github.com/kun905/ai-whale-downloads/releases/tag/v0.7.0) · [对应的公开源码](https://github.com/kun905/ai-whale-launcher-open/tree/v0.7.0)（AGPL-3.0）
 > **Codex 安装与更新**　启动时及每 6 小时检查官方稳定版，首页提示新版。确认后才下载，可延后 24 小时提醒。设置中可单独关闭自动检查。
 >
-> **生图助手重连**　修复部分 Windows 路径和授权文件短暂占用导致的 IMAGE_NOT_CONNECTED。升级后请完全退出 Codex，再从新版启动器打开一次。
+> **AI 视频与生图助手**　支持按设备开放 AI 视频询价、确认提交和断线查单；同时修复部分 Windows 路径和授权文件短暂占用导致的 IMAGE_NOT_CONNECTED。升级后请完全退出 Codex，再从新版启动器打开一次。
 >
 > **离线中文（实验）**　在「本机工具 → Codex 界面语言」点击「启用简体中文」，保存工作并完全退出 Codex，再从 AI Whale 启动。无法获取远程语言设置时，启动器会尝试加载 Codex 自带的中文翻译。功能默认关闭，可恢复原语言。部分界面可能仍显示英文，登录、对话和生图仍需联网。
 >
